@@ -1,0 +1,6 @@
+# Keep the original client-named drawing out of the public repository.
+/assets/images/khadim-hussain-floor-plan.png
+
+# Common operating-system files
+.DS_Store
+Thumbs.db
