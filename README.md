@@ -1,32 +1,54 @@
-# Muhammad Talha Khan — Portfolio
+# Muhammad Talha Khan | Portfolio
 
-A static portfolio for selected civil engineering, CAD, GIS, and front-end projects.
+**Civil Engineering · CAD & GIS · Front-end Development**
+
+A collection of selected engineering and web projects, bringing technical drawings, terrain analysis, and interactive interfaces together in one portfolio.
+
+<p align="center">
+  <img src="assets/images/Screenshot%202026-12-01%20153528.png" alt="Portfolio homepage with a CAD-inspired hero design" width="100%">
+</p>
+
+## Portfolio previews
+
+<table>
+  <tr>
+    <td align="center"><strong>Featured projects</strong></td>
+    <td align="center"><strong>Services</strong></td>
+  </tr>
+  <tr>
+    <td><img src="assets/images/Screenshot%202026-12-01%20153546.png" alt="Portfolio project gallery" width="100%"></td>
+    <td><img src="assets/images/Screenshot%202026-12-01%20153605.png" alt="Portfolio services section" width="100%"></td>
+  </tr>
+</table>
+
+## What’s inside
+
+- **Engineering:** AutoCAD residential drafting and QGIS terrain and contour analysis.
+- **Web development:** responsive interfaces and JavaScript applications.
+- **Project details:** filter projects by category and open each card for its description, tools, and available files.
+- **Accessible controls:** keyboard-friendly project dialog, mobile navigation, and visible focus styles.
+- **Theme and contact tools:** light and dark themes, an email link, and a copy-email button.
 
 ## Run locally
 
-Open `index.html` in a browser. The site uses plain HTML, CSS, and JavaScript and does not need a build step or package installation.
+No installation or build step is needed. Download or clone the repository, then open `index.html` in a browser.
 
-## Features
+## Project structure
 
-- Responsive layout with mobile navigation
-- Light and dark themes, with the selected theme saved in the browser
-- Project cards with category filters and a details dialog
-- Email link and copy-email button
+| Path | Purpose |
+| --- | --- |
+| `index.html` | Page content and structure |
+| `css/variables.css` | Theme colors, fonts, and shared values |
+| `css/style.css` | Layout, components, and responsive styles |
+| `js/projects-data.js` | Project titles, descriptions, images, and links |
+| `js/main.js` | Theme, navigation, filters, dialog, and contact interactions |
+| `assets/images/` | Project previews and portfolio screenshots |
+| `assets/drawings/` | Downloadable drawing files |
 
-## Project files
+## Add or update a project
 
-- `index.html` — page content and layout
-- `css/variables.css` — theme colors, fonts, and shared values
-- `css/style.css` — page and responsive styles
-- `js/projects-data.js` — project titles, descriptions, images, and links
-- `js/main.js` — navigation, theme, filters, dialog, and contact interactions
-- `assets/images/` — project previews
-- `assets/drawings/` — downloadable drawing files
-
-## Update a project
-
-Edit the matching entry in `js/projects-data.js`. Place its preview in `assets/images/` and update the `image` and `imageAlt` values. Add a `link` and `linkLabel` when you want visitors to open or download a file or repository.
+Edit an entry in `js/projects-data.js`. Add the preview image under `assets/images/`, then update the entry’s `image` and `imageAlt` values. For a project visitors can open or download, include a `link` and `linkLabel`.
 
 ## Publish
 
-This is a static site. It can be hosted from the repository root with GitHub Pages or another static hosting service; no build command is required.
+The site is static and can be hosted from the repository root with GitHub Pages or another static hosting provider. There is no build command.

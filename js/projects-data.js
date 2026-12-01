@@ -65,7 +65,7 @@ const PROJECTS_DATA = [
       "Preferences saved between visits"
     ],
     tags: ["HTML", "CSS", "JavaScript"],
-    image: "assets/images/browser-extensions-manager.png",
+    image: "assets/images/browser-extensions-manager-preview.png",
     imageAlt: "Browser extensions manager with search and status filters",
     link: "https://github.com/CodexTalha/browser-extensions-manager",
     linkLabel: "View on GitHub"
